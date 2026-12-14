@@ -22,7 +22,7 @@ stdenv.mkDerivation {
 
   src = fetchurl {
     url = "https://desktop-release.q.us-east-1.amazonaws.com/latest/kirocli-${arch}-linux-musl.zip";
-    hash = "sha256-LGLlAKwQvUOhCtqYcoh+OIAyut1EEDO6KnHu/ldWYek=";
+    hash = "sha256-AiQt4LINplyqHa7D3cX1UNr4ag3EqE+SVK6alkBrbKU=";
   };
 
   nativeBuildInputs = [ unzip makeWrapper ];
