@@ -13,13 +13,11 @@
       perSystem = { pkgs, ... }: {
         packages = {
           kiro = pkgs.callPackage ./pkgs/kiro.nix { };
-          goose = pkgs.callPackage ./pkgs/goose.nix { };
           advanced-camera-card = pkgs.callPackage ./pkgs/advanced-camera-card.nix {};
         };
       };
       flake = {
         overlays.default = final: prev: {
-          goose = final.callPackage ./pkgs/goose.nix { };
           kiro = final.callPackage ./pkgs/kiro.nix { };
           advanced-camera-card = final.callPackage ./pkgs/advanced-camera-card.nix {};
         };
