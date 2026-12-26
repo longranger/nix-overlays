@@ -23,7 +23,7 @@ let
 
     src = fetchurl {
       url = "https://desktop-release.q.us-east-1.amazonaws.com/latest/kirocli-${arch}-linux-musl.zip";
-      hash = "sha256-R4G1eRWKyq6vexAsrb/BkmAje+3+VSQmL+wJLpNizxk=";
+      hash = "sha256-c+NiLE8La1yCcQKbO4AazGp/q2xZNAUOzoPuAb1B9iQ";
     };
 
     nativeBuildInputs = [ unzip makeWrapper ];
